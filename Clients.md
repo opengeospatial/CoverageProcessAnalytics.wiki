@@ -1,5 +1,3 @@
-# Clients
-
 ## Client 1 (replace title)
 
 TBA
