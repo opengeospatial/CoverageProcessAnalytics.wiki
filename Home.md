@@ -4,10 +4,10 @@ On this wiki you will find:
 
 [Datasets](./Datasets)
 
-Services
+[Services](./Services)
 
-Clients
+[Clients](./Clients)
 
-Validation
+[Validation](./Validation)
 
 ...and other resources for the sprint.
